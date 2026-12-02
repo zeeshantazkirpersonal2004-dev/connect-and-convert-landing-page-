@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#071426">
+<title>Thank You | Connect & Convert</title>
+<!-- Keep the same GTM container snippet here as on index.html. -->
+<script>window.dataLayer=window.dataLayer||[];</script>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 80% 10%,#3456a955,transparent 35%),linear-gradient(135deg,#071426,#12284b);font-family:"DM Sans",Arial,sans-serif;color:#fff}.card{width:min(600px,100%);padding:48px 38px;text-align:center;border:1px solid #ffffff20;border-radius:25px;background:#ffffff0c;backdrop-filter:blur(15px);box-shadow:0 30px 90px #0004}.mark{width:70px;height:70px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;background:#d9fff1;color:#087d59;font-size:34px;font-weight:900}.eyebrow{color:#a9c3ff;font-size:11px;font-weight:800;letter-spacing:1.5px}.card h1{font-size:clamp(32px,6vw,46px);line-height:1.13;letter-spacing:-1.8px;margin:13px 0}.card p{color:#c4d0e4;font-size:15px;line-height:1.8;margin:0 auto 25px;max-width:460px}.btn{display:inline-flex;padding:14px 20px;border-radius:11px;background:linear-gradient(110deg,#4263eb,#6859e8);color:white;text-decoration:none;font-weight:800;font-size:13px}.small{display:block;color:#9eacc4;font-size:11px;margin-top:24px}.brand{font-weight:900;font-size:15px;margin-bottom:30px}.brand span{color:#91a8ff}
+</style>
+</head>
+<body><main class="card"><div class="brand">Connect <span>&</span> Convert</div><div class="mark">✓</div><div class="eyebrow">ENQUIRY RECEIVED</div><h1>Thank you for connecting with us.</h1><p>Your enquiry has been submitted successfully. Our team will review the details and contact you to discuss your business goals.</p><a class="btn" href="/">Back to Homepage&nbsp; →</a><span class="small">Connect & Convert · Education & Real Estate Marketing</span></main>
+<script>
+  // Conversion fires only when redirected here after a successful server response.
+  if (sessionStorage.getItem('cc_lead_success') === '1') {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({event:'generate_lead',form_id:'agency_lead_form',industry:sessionStorage.getItem('cc_lead_industry')||'unknown'});
+    sessionStorage.removeItem('cc_lead_success');
+    sessionStorage.removeItem('cc_lead_industry');
+  }
+</script>
+</body></html>
